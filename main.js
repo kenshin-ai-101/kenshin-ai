@@ -2,6 +2,55 @@ const sections = [...document.querySelectorAll("[data-section]")];
 const navLinks = [...document.querySelectorAll(".nav-links a")];
 const progress = document.querySelector("[data-progress]");
 
+const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const hasGSAP = typeof window.gsap !== "undefined";
+
+function initHeroReveal() {
+  document.body.classList.add("is-ready");
+
+  if (hasGSAP && !reduceMotion) {
+    const heroItems = gsap.utils.toArray("#hero [data-reveal]");
+    const portrait = document.querySelector("#hero .hero__portrait");
+
+    if (heroItems.length) {
+      document.body.classList.add("has-hero-motion");
+      gsap.set(heroItems, { opacity: 0, y: 20 });
+      gsap.to(heroItems, {
+        opacity: 1,
+        y: 0,
+        duration: 1,
+        ease: "power3.out",
+        stagger: 0.14,
+        delay: 0.25,
+        onComplete: () => document.body.classList.remove("has-hero-motion"),
+      });
+    }
+
+    if (portrait) {
+      gsap.set(portrait, { opacity: 0, clipPath: "inset(0 100% 0 0)" });
+
+      const runPortraitReveal = () => {
+        gsap.to(portrait, {
+          opacity: 0.96,
+          clipPath: "inset(0 0% 0 0)",
+          duration: 1.15,
+          ease: "power3.out",
+          delay: 0.45,
+        });
+      };
+
+      if (portrait.complete && portrait.naturalWidth) runPortraitReveal();
+      else portrait.addEventListener("load", runPortraitReveal, { once: true });
+    }
+  }
+}
+
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", initHeroReveal);
+} else {
+  initHeroReveal();
+}
+
 const observer = new IntersectionObserver(
   (entries) => {
     const visible = entries
@@ -52,6 +101,6 @@ document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
     const target = document.querySelector(anchor.getAttribute("href"));
     if (!target) return;
     event.preventDefault();
-    target.scrollIntoView({ behavior: "smooth", block: "start" });
+    target.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
   });
 });
