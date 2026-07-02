@@ -217,58 +217,129 @@
       </section>
 
       <section class="section writing" id="writing" data-section>
-        <div class="side-word">KENSHIN</div>
-        <div class="writing__top">
-          <h2>Writing</h2>
-          <div class="writing-tabs" aria-label="Writing categories">
-            <span class="is-active">写</span>
-            <span>教<small>SOON</small></span>
-            <span>建<small>SOON</small></span>
+        <header class="writing__head">
+          <h2 class="writing__title">Writing</h2>
+          <div class="writing__cats" aria-label="Writing categories">
+            <span class="writing__cat-title">写 — WRITE</span>
+            <span class="writing__cat-row">
+              <span class="writing__cat-current">写</span>
+              <i class="dotsep"></i>
+              <span class="cat cat--soon"><b class="cat__zh">教</b><i class="cat__soon">SOON</i></span>
+              <i class="dotsep"></i>
+              <span class="cat cat--soon"><b class="cat__zh">建</b><i class="cat__soon">SOON</i></span>
+            </span>
           </div>
-        </div>
+        </header>
+
         <div class="writing__grid">
-          <article class="featured-post">
-            <span class="post-num">01</span>
-            <img src="./design-references/kenshin-site/assets/writing-cover-01-ai-transition.png" alt="" />
-            <h3>我如何从金融数据中台转向 AI 独立开发</h3>
-            <p>从旧工程经验到新 AI 工具链，记录转型逻辑和长期路线。</p>
-            <div class="post-meta">
-              <span>AI 转型</span>
-              <time>2026</time>
-              <a href="#contact">阅读 <b>→</b></a>
+          <a class="feat" href="#contact">
+            <span class="feat__frame">
+              <img
+                class="feat__img"
+                src="./design-references/kenshin-site/assets/writing-cover-01-ai-transition.png"
+                alt=""
+                loading="lazy"
+              />
+            </span>
+            <div class="feat__body">
+              <h3 class="feat__title">我如何从金融数据中台转向 AI 独立开发</h3>
+              <p class="feat__dek">从旧工程经验到新 AI 工具链，记录转型逻辑和长期路线。</p>
+              <div class="feat__meta">
+                <span class="feat__tag">AI 转型</span>
+                <span class="dotsep"></span>
+                <span>2026.01.18</span>
+                <span class="feat__views">
+                  <svg class="viewico" viewBox="0 0 24 24" aria-hidden="true">
+                    <path fill="none" stroke="currentColor" stroke-width="1.7" d="M2 12s3.5-6.5 10-6.5S22 12 22 12s-3.5 6.5-10 6.5S2 12 2 12Z" />
+                    <circle cx="12" cy="12" r="2.5" fill="none" stroke="currentColor" stroke-width="1.7" />
+                  </svg>
+                  4.6 万
+                </span>
+              </div>
+              <span class="feat__read">阅读 <span class="arr">→</span></span>
             </div>
-          </article>
-          <div class="post-list">
-            <article>
-              <span class="post-num">02</span>
-              <img src="./design-references/kenshin-site/assets/writing-cover-02-dev-workflow.png" alt="" />
-              <div>
-                <h3>Claude Code / Codex<br />如何改变我的开发流</h3>
-                <span>AI 工程</span>
+          </a>
+
+          <div class="writing__list">
+            <a class="wpost" href="#contact">
+              <span class="wpost__idx">02</span>
+              <div class="wpost__body">
+                <h3 class="wpost__title">Claude Code / Codex<br />如何改变我的开发流</h3>
+                <div class="wpost__meta">
+                  <span class="wpost__tag">AI 工程</span>
+                  <span class="dotsep"></span>
+                  <span>2026.03.12</span>
+                  <span class="wpost__views">
+                    <svg class="viewico" viewBox="0 0 24 24" aria-hidden="true">
+                      <path fill="none" stroke="currentColor" stroke-width="1.7" d="M2 12s3.5-6.5 10-6.5S22 12 22 12s-3.5 6.5-10 6.5S2 12 2 12Z" />
+                      <circle cx="12" cy="12" r="2.5" fill="none" stroke="currentColor" stroke-width="1.7" />
+                    </svg>
+                    2.3 万
+                  </span>
+                </div>
               </div>
-              <a href="#contact">—</a>
-            </article>
-            <article>
-              <span class="post-num">03</span>
-              <img src="./design-references/kenshin-site/assets/writing-cover-03-business-workflow.png" alt="" />
-              <div>
-                <h3>AI 商业应用不是 demo，<br />而是工作流改造</h3>
-                <span>商业应用</span>
+              <span class="wpost__thumb">
+                <img
+                  src="./design-references/kenshin-site/assets/writing-cover-02-dev-workflow.png"
+                  alt=""
+                  loading="lazy"
+                />
+              </span>
+            </a>
+            <a class="wpost" href="#contact">
+              <span class="wpost__idx">03</span>
+              <div class="wpost__body">
+                <h3 class="wpost__title">AI 商业应用不是 demo，<br />而是工作流改造</h3>
+                <div class="wpost__meta">
+                  <span class="wpost__tag">商业应用</span>
+                  <span class="dotsep"></span>
+                  <span>2026.04.08</span>
+                  <span class="wpost__views">
+                    <svg class="viewico" viewBox="0 0 24 24" aria-hidden="true">
+                      <path fill="none" stroke="currentColor" stroke-width="1.7" d="M2 12s3.5-6.5 10-6.5S22 12 22 12s-3.5 6.5-10 6.5S2 12 2 12Z" />
+                      <circle cx="12" cy="12" r="2.5" fill="none" stroke="currentColor" stroke-width="1.7" />
+                    </svg>
+                    1.7 万
+                  </span>
+                </div>
               </div>
-              <a href="#contact">—</a>
-            </article>
-            <article>
-              <span class="post-num">04</span>
-              <img src="./design-references/kenshin-site/assets/writing-cover-04-indie-launch.png" alt="" />
-              <div>
-                <h3>一个独立开发项目<br />从想法到上线的记录</h3>
-                <span>Build Log</span>
+              <span class="wpost__thumb">
+                <img
+                  src="./design-references/kenshin-site/assets/writing-cover-03-business-workflow.png"
+                  alt=""
+                  loading="lazy"
+                />
+              </span>
+            </a>
+            <a class="wpost" href="#contact">
+              <span class="wpost__idx">04</span>
+              <div class="wpost__body">
+                <h3 class="wpost__title">一个独立开发项目<br />从想法到上线的记录</h3>
+                <div class="wpost__meta">
+                  <span class="wpost__tag">Build Log</span>
+                  <span class="dotsep"></span>
+                  <span>2026.05.24</span>
+                  <span class="wpost__views">
+                    <svg class="viewico" viewBox="0 0 24 24" aria-hidden="true">
+                      <path fill="none" stroke="currentColor" stroke-width="1.7" d="M2 12s3.5-6.5 10-6.5S22 12 22 12s-3.5 6.5-10 6.5S2 12 2 12Z" />
+                      <circle cx="12" cy="12" r="2.5" fill="none" stroke="currentColor" stroke-width="1.7" />
+                    </svg>
+                    1.2 万
+                  </span>
+                </div>
               </div>
-              <a href="#contact">—</a>
-            </article>
-            <a class="view-all" href="#contact">查看全部 <span>→</span></a>
+              <span class="wpost__thumb">
+                <img
+                  src="./design-references/kenshin-site/assets/writing-cover-04-indie-launch.png"
+                  alt=""
+                  loading="lazy"
+                />
+              </span>
+            </a>
           </div>
         </div>
+
+        <a class="writing__all" href="#contact">查看全部 <span class="arr">→</span></a>
       </section>
 
       <section class="section teach" id="teach" data-section data-theme="teach">
