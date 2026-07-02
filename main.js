@@ -1,6 +1,7 @@
 const sections = [...document.querySelectorAll("[data-section]")];
 const navLinks = [...document.querySelectorAll(".nav-links a")];
 const progress = document.querySelector("[data-progress]");
+const teachEl = document.getElementById("teach");
 
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 const hasGSAP = typeof window.gsap !== "undefined";
@@ -42,6 +43,46 @@ function initHeroReveal() {
       if (portrait.complete && portrait.naturalWidth) runPortraitReveal();
       else portrait.addEventListener("load", runPortraitReveal, { once: true });
     }
+
+    const teachItems = gsap.utils.toArray("#teach [data-reveal]");
+    const teachSection = document.getElementById("teach");
+    if (teachSection && teachItems.length) {
+      document.body.classList.add("has-teach-motion");
+      gsap.set(teachItems, { opacity: 0, y: 30 });
+
+      const revealTeach = () => {
+        gsap.to(teachItems, {
+          opacity: 1,
+          y: 0,
+          duration: 1.4,
+          ease: "power3.out",
+          stagger: 0.2,
+          onComplete: () => document.body.classList.remove("has-teach-motion"),
+        });
+      };
+
+      const teachObserver = new IntersectionObserver(
+        (entries) => {
+          if (!entries.some((entry) => entry.isIntersecting)) return;
+          revealTeach();
+          teachObserver.disconnect();
+        },
+        { rootMargin: "-24% 0px -24% 0px" },
+      );
+      teachObserver.observe(teachSection);
+
+      const maybeRevealTeach = () => {
+        const rect = teachSection.getBoundingClientRect();
+        if (rect.top < window.innerHeight * 0.76 && rect.bottom > window.innerHeight * 0.24) {
+          revealTeach();
+          teachObserver.disconnect();
+        }
+      };
+
+      maybeRevealTeach();
+      window.addEventListener("load", maybeRevealTeach, { once: true });
+      requestAnimationFrame(maybeRevealTeach);
+    }
   }
 }
 
@@ -60,8 +101,6 @@ const observer = new IntersectionObserver(
     if (!visible) return;
 
     const id = visible.target.id;
-    document.body.classList.toggle("is-teach", id === "teach");
-
     navLinks.forEach((link) => {
       link.classList.toggle("is-active", link.getAttribute("href") === `#${id}`);
     });
@@ -75,6 +114,26 @@ const observer = new IntersectionObserver(
 );
 
 sections.forEach((section) => observer.observe(section));
+
+if (teachEl) {
+  const NAV_LINE = 36;
+  let teachRaf = 0;
+
+  const syncTeachTheme = () => {
+    teachRaf = 0;
+    const rect = teachEl.getBoundingClientRect();
+    const overDark = rect.top <= NAV_LINE && rect.bottom >= NAV_LINE;
+    document.body.classList.toggle("is-teach", overDark);
+  };
+
+  const onTeachScroll = () => {
+    if (!teachRaf) teachRaf = requestAnimationFrame(syncTeachTheme);
+  };
+
+  window.addEventListener("scroll", onTeachScroll, { passive: true });
+  window.addEventListener("resize", onTeachScroll, { passive: true });
+  syncTeachTheme();
+}
 
 let progressStarted = false;
 
