@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kenshin — AI practice × build in public</title>
+    <meta
+      name="description"
+      content="Kenshin 的个人网站。记录 AI 实践、独立开发、AI 商业应用和公开建造过程。"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Noto+Sans+SC:wght@300;400;500&family=Noto+Serif+SC:wght@500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,500;1,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-grain" aria-hidden="true"></div>
+    <aside class="rail" aria-hidden="true">
+      <span class="rail__dot"></span>
+      <span class="rail__tick rail__tick--one"></span>
+      <span class="rail__tick rail__tick--two"></span>
+      <span class="rail__tick rail__tick--three"></span>
+      <span class="rail__tick rail__tick--four"></span>
+    </aside>
+
+    <header class="site-nav" data-nav>
+      <a class="brand" href="#hero" aria-label="Kenshin home">
+        <span class="brand__mark">K</span><span class="brand__dot"></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#about">ABOUT</a>
+        <span>·</span>
+        <a href="#writing">WRITING</a>
+        <span>·</span>
+        <a href="#teach">TEACH</a>
+        <span>·</span>
+        <a href="#build">BUILD</a>
+        <span>·</span>
+        <a href="#contact">CONTACT</a>
+      </nav>
+      <div class="nav-meta">
+        <a class="github-link" href="https://github.com/kenshin-ai-101" target="_blank" rel="noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M12 2.2a9.8 9.8 0 0 0-3.1 19.1c.5.1.7-.2.7-.5v-1.8c-2.9.6-3.5-1.2-3.5-1.2-.5-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 0 1.6 1.1 1.6 1.1.9 1.5 2.4 1.1 3 .8.1-.7.4-1.1.7-1.4-2.3-.3-4.7-1.2-4.7-5a3.9 3.9 0 0 1 1-2.7c-.1-.3-.5-1.3.1-2.7 0 0 .9-.3 2.8 1a9.7 9.7 0 0 1 5.1 0c1.9-1.3 2.8-1 2.8-1 .6 1.4.2 2.4.1 2.7a3.9 3.9 0 0 1 1 2.7c0 3.9-2.4 4.8-4.7 5 .4.3.8 1 .8 2v2.9c0 .3.2.6.7.5A9.8 9.8 0 0 0 12 2.2Z"
+              fill="currentColor"
+            />
+          </svg>
+          GitHub
+        </a>
+        <span class="nav-divider"></span>
+        <span class="live-dot"></span>
+        <span class="live-label">LIVE</span>
+      </div>
+    </header>
+
+    <main>
+      <section class="section hero" id="hero" data-section>
+        <div class="section-number section-number--hero">01</div>
+        <div class="hero__copy">
+          <h1>Kenshin</h1>
+          <p class="hero__tagline">AI practice <span>×</span> build in public</p>
+          <p class="hero__slogan">持续探索 · 持续记录 · 持续建造 · 增援未来的自己。</p>
+          <div class="hero__actions" aria-label="Hero actions">
+            <a class="text-cta text-cta--primary" href="#writing">查看内容 <span>→</span></a>
+            <a class="text-cta" href="#contact">联系我 <span>→</span></a>
+          </div>
+        </div>
+        <div class="hero__visual" aria-label="Kenshin portrait">
+          <span class="corner corner--tl"></span>
+          <span class="corner corner--tr"></span>
+          <span class="corner corner--bl"></span>
+          <span class="corner corner--br"></span>
+          <img
+            src="./design-references/kenshin-site/assets/hero-portrait-paper.png"
+            alt="Kenshin illustrated portrait"
+          />
+          <p class="vertical-quote">所有的记录<br />都是在为未来铺路。</p>
+          <span class="stamp">剑心</span>
+        </div>
+      </section>
+
+      <section class="section about" id="about" data-section>
+        <div class="section-number"><span>02</span><small>/ 06</small></div>
+        <div class="about__intro">
+          <h2>About me</h2>
+          <p>我是Kenshin，10年FinTech与数据中台开发经历</p>
+          <p>2025年转向AI，持续实践AI Agent、AI应用开发和商业化落地</p>
+          <p>持续分享、记录、建造，增援未来的自己</p>
+
+          <article class="blueprint" aria-label="SPEC.001">
+            <div class="blueprint__corner blueprint__corner--tl"></div>
+            <div class="blueprint__corner blueprint__corner--tr"></div>
+            <div class="blueprint__corner blueprint__corner--bl"></div>
+            <div class="blueprint__corner blueprint__corner--br"></div>
+            <div class="blueprint__text">
+              <h3>SPEC.001</h3>
+              <dl>
+                <div><dt>FOCUS</dt><dd>AI PRACTICE &amp; DEV</dd></div>
+                <div><dt>TOPIC</dt><dd>AI 实践 &amp; 独立开发</dd></div>
+                <div><dt>FORMAT</dt><dd>ARTICLE / TUTORIAL / OPEN SOURCE</dd></div>
+                <div><dt>VALUE</dt><dd>LONG-TERM</dd></div>
+                <div><dt>EST.</dt><dd>2025</dd></div>
+                <div><dt>BASE</dt><dd>HANGZHOU</dd></div>
+                <div><dt>COORD</dt><dd>N 30°16′ · E 120°09′</dd></div>
+              </dl>
+            </div>
+            <div class="blueprint__portrait">
+              <span></span>
+              <img src="./design-references/kenshin-site/assets/about-line-portrait.png" alt="" />
+            </div>
+          </article>
+        </div>
+
+        <div class="about__systems">
+          <div class="triad" aria-label="写 教 建">
+            <div class="triad__line"></div>
+            <div class="triad__node"><strong>写</strong><span>WRITE</span></div>
+            <div class="triad__node"><strong>教</strong><span>TEACH</span></div>
+            <div class="triad__node"><strong>建</strong><span>BUILD</span></div>
+          </div>
+
+          <article class="signals">
+            <h3>全平台信号台 · LIVE / SOON</h3>
+            <div class="signal-row">
+              <span class="signal-icon signal-icon--x">𝕏</span>
+              <span>X</span>
+              <span>@kenshin87654321</span>
+              <b>LIVE</b>
+            </div>
+            <div class="signal-row">
+              <span class="signal-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 2.2a9.8 9.8 0 0 0-3.1 19.1c.5.1.7-.2.7-.5v-1.8c-2.9.6-3.5-1.2-3.5-1.2-.5-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 0 1.6 1.1 1.6 1.1.9 1.5 2.4 1.1 3 .8.1-.7.4-1.1.7-1.4-2.3-.3-4.7-1.2-4.7-5a3.9 3.9 0 0 1 1-2.7c-.1-.3-.5-1.3.1-2.7 0 0 .9-.3 2.8 1a9.7 9.7 0 0 1 5.1 0c1.9-1.3 2.8-1 2.8-1 .6 1.4.2 2.4.1 2.7a3.9 3.9 0 0 1 1 2.7c0 3.9-2.4 4.8-4.7 5 .4.3.8 1 .8 2v2.9c0 .3.2.6.7.5A9.8 9.8 0 0 0 12 2.2Z"/></svg>
+              </span>
+              <span>GitHub</span>
+              <span>@kenshin-ai-101</span>
+              <b>LIVE</b>
+            </div>
+            <div class="signal-row">
+              <span class="signal-icon signal-icon--wechat">●●</span>
+              <span>微信公众号</span>
+              <span>@沈师傅的AI SPACE</span>
+              <em>COMING SOON</em>
+            </div>
+            <div class="signal-row">
+              <span class="signal-icon signal-icon--book">小红书</span>
+              <span>小红书</span>
+              <span>—</span>
+              <em>COMING SOON</em>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section writing" id="writing" data-section>
+        <div class="side-word">KENSHIN</div>
+        <div class="writing__top">
+          <h2>Writing</h2>
+          <div class="writing-tabs" aria-label="Writing categories">
+            <span class="is-active">写</span>
+            <span>教<small>SOON</small></span>
+            <span>建<small>SOON</small></span>
+          </div>
+        </div>
+        <div class="writing__grid">
+          <article class="featured-post">
+            <span class="post-num">01</span>
+            <img src="./design-references/kenshin-site/assets/writing-cover-01-ai-transition.png" alt="" />
+            <h3>我如何从金融数据中台转向 AI 独立开发</h3>
+            <p>从旧工程经验到新 AI 工具链，记录转型逻辑和长期路线。</p>
+            <div class="post-meta">
+              <span>AI 转型</span>
+              <time>2026</time>
+              <a href="#contact">阅读 <b>→</b></a>
+            </div>
+          </article>
+          <div class="post-list">
+            <article>
+              <span class="post-num">02</span>
+              <img src="./design-references/kenshin-site/assets/writing-cover-02-dev-workflow.png" alt="" />
+              <div>
+                <h3>Claude Code / Codex<br />如何改变我的开发流</h3>
+                <span>AI 工程</span>
+              </div>
+              <a href="#contact">—</a>
+            </article>
+            <article>
+              <span class="post-num">03</span>
+              <img src="./design-references/kenshin-site/assets/writing-cover-03-business-workflow.png" alt="" />
+              <div>
+                <h3>AI 商业应用不是 demo，<br />而是工作流改造</h3>
+                <span>商业应用</span>
+              </div>
+              <a href="#contact">—</a>
+            </article>
+            <article>
+              <span class="post-num">04</span>
+              <img src="./design-references/kenshin-site/assets/writing-cover-04-indie-launch.png" alt="" />
+              <div>
+                <h3>一个独立开发项目<br />从想法到上线的记录</h3>
+                <span>Build Log</span>
+              </div>
+              <a href="#contact">—</a>
+            </article>
+            <a class="view-all" href="#contact">查看全部 <span>→</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section teach" id="teach" data-section data-theme="teach">
+        <img class="teach__bg" src="./design-references/kenshin-site/assets/teach-bg-dark-desk.png" alt="" />
+        <div class="teach__shade"></div>
+        <div class="teach__status">PREP · 00:00:00 <span></span> REC</div>
+        <div class="teach__episode">EP.01 · 筹备中</div>
+
+        <div class="teach__center">
+          <p>教 — TEACH</p>
+          <h2>Teach</h2>
+          <h3>AI 时代，开发者最该掌握的能力是什么？</h3>
+          <p class="teach__soon">敬请期待 · 教程筹备中</p>
+        </div>
+        <div class="player">
+          <button type="button" aria-label="Play preview"></button>
+          <time>00:00</time>
+          <span class="player__dot"></span>
+          <div class="player__bar"><span></span></div>
+          <span class="player__dash">--:--</span>
+          <span class="player__icon">⌕</span>
+          <span class="player__icon">□</span>
+        </div>
+        <div class="teach__links">
+          <a href="#contact">关注公众号 <span>→</span></a>
+          <a href="#contact">X 关注 <span>→</span></a>
+          <a href="#contact">联系我 <span>→</span></a>
+        </div>
+      </section>
+
+      <section class="section build" id="build" data-section>
+        <div class="build__copy">
+          <p class="section-kicker">建 — BUILD</p>
+          <h2>Build</h2>
+          <p>公开建造中 · 开源</p>
+          <a class="build__github" href="https://github.com/kenshin-ai-101" target="_blank" rel="noreferrer">
+            GitHub <span>→</span> github.com/kenshin-ai-101
+          </a>
+        </div>
+
+        <div class="build__board">
+          <article class="git-panel">
+            <h3>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v7m0 0a3 3 0 1 0 0 6m0-6a3 3 0 1 1 0 6m0-6h8a2 2 0 0 0 2-2V4m0 0-2 2m2-2 2 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              main
+            </h3>
+            <div class="git-line">
+              <span><b>9f3a1c2</b><small>chore: init repo</small><em>Apr 12</em></span>
+              <span><b>a7d2b89</b><small>feat: core engine</small><em>Apr 16</em></span>
+              <span><b>c3e8f91</b><small>feat: plugin sdk</small><em>Apr 20</em></span>
+              <span><b>d4b7a6e</b><small>feat: web client</small><em>Apr 24</em></span>
+              <span><b>e91f0bd</b><small>docs: build guide</small><em>Apr 27</em></span>
+              <span class="is-head"><b>f6c2d4a</b><small>refactor: runtime</small><em>May 02</em></span>
+            </div>
+          </article>
+
+          <article class="terminal">
+            <div class="terminal__bar"><i></i><i></i><i></i><span>kenshin@build</span></div>
+            <pre><code>$ kenshin build --in-public
+
+compiling projects...
+
+[#############################-----] <span data-progress>82%</span>
+
+modules    6/6
+status     compiling
+mode       in public
+
+→ keep shipping.</code></pre>
+          </article>
+
+          <article class="project-queue">
+            <header><span>PROJECT QUEUE</span><span>STATUS</span></header>
+            <div><i>&lt;/&gt;</i><span>CodePilotWeb</span><b>compiled</b></div>
+            <div><i>&gt;_</i><span>kenshin-tools-wall</span><b>compiled</b></div>
+            <div><i>□</i><span>foodbook 食之书</span><b>compiled</b></div>
+            <div><i>◎</i><span>kenshin-site</span><b>compiled</b></div>
+            <div><i>AI</i><span>Script.ai</span><b>compiled</b></div>
+            <div><i>▣</i><span>ziweidoushu</span><b class="is-queued">queued</b></div>
+          </article>
+        </div>
+        <div class="ruler">
+          <span>build area 960×540</span>
+          <i></i>
+          <b>0px</b><b>120px</b><b>240px</b><b>360px</b><b>480px</b><b>600px</b><b>720px</b><b>840px</b><b>960px</b>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact" data-section>
+        <div class="section-number section-number--contact"><span>06</span><small>/ 06</small></div>
+        <div class="contact__rail">KENSHIN</div>
+        <span class="contact__seal">剑心<br /></span>
+        <p class="contact__kicker">GET IN TOUCH / 联系</p>
+        <h2>Let’s talk.</h2>
+        <svg class="underline" viewBox="0 0 390 24" aria-hidden="true">
+          <path d="M4 14 C84 5 164 9 250 11 C309 13 350 15 386 18" />
+        </svg>
+        <p class="contact__copy">聊聊 AI、内容共创，或者一起搞点长期有价值的事情。</p>
+        <p class="available"><span></span>当前开放合作 · Available</p>
+
+        <div class="marquee" aria-label="Kenshin themes">
+          <div>
+            <span>10000小时定律</span><b>·</b><span>AI 实践</span><b>·</b><span>独立开发</span><b>·</b><span>build in public</span><b>·</b>
+            <span>AI Agent</span><b>·</b><span>商业应用</span><b>·</b><span>持续探索</span><b>·</b><span>持续记录</span><b>·</b><span>持续建造</span><b>·</b><span>增援未来的自己</span>
+          </div>
+        </div>
+
+        <div class="contact-links">
+          <a href="mailto:hello@kenshinai.com"><strong>EMAIL <span>→</span></strong><em>hello@kenshinai.com</em></a>
+          <a href="https://x.com/kenshin87654321" target="_blank" rel="noreferrer"><strong>X DM <span>→</span></strong><em>@kenshin87654321</em></a>
+          <a href="https://github.com/kenshin-ai-101" target="_blank" rel="noreferrer"><strong>GITHUB <span>→</span></strong><em>@kenshin-ai-101</em></a>
+          <a href="#contact"><strong>微信社群 · 敬请期待</strong><em></em></a>
+        </div>
+        <footer>© 2026 Kenshin · <a href="#hero">回到顶部 <span>↑</span></a></footer>
+      </section>
+    </main>
+
+    <script src="./main.js"></script>
+  </body>
+</html>
