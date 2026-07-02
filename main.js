@@ -1,6 +1,5 @@
 const sections = [...document.querySelectorAll("[data-section]")];
 const navLinks = [...document.querySelectorAll(".nav-links a")];
-const progress = document.querySelector("[data-progress]");
 const teachEl = document.getElementById("teach");
 
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -105,7 +104,6 @@ const observer = new IntersectionObserver(
       link.classList.toggle("is-active", link.getAttribute("href") === `#${id}`);
     });
 
-    if (id === "build") runBuildProgress();
   },
   {
     rootMargin: "-42% 0px -42% 0px",
@@ -133,26 +131,6 @@ if (teachEl) {
   window.addEventListener("scroll", onTeachScroll, { passive: true });
   window.addEventListener("resize", onTeachScroll, { passive: true });
   syncTeachTheme();
-}
-
-let progressStarted = false;
-
-function runBuildProgress() {
-  if (progressStarted || !progress) return;
-  progressStarted = true;
-
-  const start = performance.now();
-  const duration = 1400;
-  const target = 82;
-
-  function tick(now) {
-    const p = Math.min(1, (now - start) / duration);
-    const eased = 1 - Math.pow(1 - p, 3);
-    progress.textContent = `${Math.round(eased * target)}%`;
-    if (p < 1) requestAnimationFrame(tick);
-  }
-
-  requestAnimationFrame(tick);
 }
 
 document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
